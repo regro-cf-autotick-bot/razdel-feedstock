@@ -7,12 +7,12 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/razdel-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/razdel-{{ version }}.tar.gz
   sha256: 4334c0fdfe34d4e888cf0ed854968c9df14f0a547df909a77f4634f9ffe626e6
 
 build:
   skip: true  # [win]
-  number: 6
+  number: 7
   entry_points:
     - razdel-ctl=razdel.tests.ctl:main
   script: {{ PYTHON }} -m pip install . -vv
